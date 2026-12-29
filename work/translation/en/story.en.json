@@ -1,0 +1,290 @@
+[
+  {
+    "id": "page00",
+    "sha256": "17c52de540cb91eb6f048a97a331297defbaca9caf4642d1ccb1f0855feacbde",
+    "scene": "opening",
+    "en": "{15}Welcome to Famista Baseball Academy.|{20}Here, young players with big dreams|get the skills and a shot at the pros."
+  },
+  {
+    "id": "page01",
+    "sha256": "2c60102a1650c3704c43672cbd77ee260b1475fd8b2a1776aa25edd82556c810",
+    "scene": "opening",
+    "en": "{15}But this year's class just laughs|{15}at anyone who'd put in the work|and grit it out to reach a goal."
+  },
+  {
+    "id": "page02",
+    "sha256": "84a2930484154e6cf44ed1df101f095620858ab045ac0f1aae3dc1a870ddbf7c",
+    "scene": "opening",
+    "en": "{15}\"Anyone can play baseball!\"|{15}\"Go pro and you'll rake in the cash!\"|{15}They think the game's a joke."
+  },
+  {
+    "id": "page03",
+    "sha256": "862d25ca6d4957e5ad798a6ff76128f12aed11f47261992166160e2696686eb1",
+    "scene": "opening",
+    "en": "{15}Coach Onigawara tears them apart.|{15}\"Is that all you've got?|{15}You're too weak to talk that big.\""
+  },
+  {
+    "id": "page04",
+    "sha256": "12dc6326cc3bee2693cd3652a91dad6ff22c88a84e870a7bc1228f5966080b91",
+    "scene": "opening",
+    "en": "{15}\"Is it because you're washouts? No.|{15}You're weak. {10}That's all.\""
+  },
+  {
+    "id": "page05",
+    "sha256": "5c61a068e507a0342dec1bd3d1224af0c39307faae3b738bf58408da6f8767e6",
+    "scene": "opening",
+    "en": "{15}That's what Onigawara seems to say|as he drills ball after ball at them.|{15}Helpless, the students crumple on the spot."
+  },
+  {
+    "id": "page06",
+    "sha256": "ea1882a6330e006751deeb72f8e10f87033eaeba814e126965ab9030ad3d80df",
+    "scene": "opening",
+    "en": "{15}But the fire in their eyes hasn't died.|{15}Those eyes tell a story.|{15}\"We'll get stronger...\""
+  },
+  {
+    "id": "page07",
+    "sha256": "7f27b6cef953b3dbcb5ee84a21a4a12833e4b32eff4f54e2fff439b7bc7167fd",
+    "scene": "track choice",
+    "en": "{15}\"All right. Pick your track.\"|{15}Onigawara's actually letting them choose!|{15}There are two tracks."
+  },
+  {
+    "id": "page08",
+    "sha256": "5edd6dea9862c7b1d33a1f6e7e0300248d1211535e960b835b028a5f1bd8397e",
+    "scene": "track choice",
+    "en": "{15}Standard guarantees steady progress.|{20}Advanced offers a shot at huge gains,|{15}but you're far more likely to wash out."
+  },
+  {
+    "id": "page09",
+    "sha256": "7e41e8ee42a0e2e77484b878aab79c60e679c19e061eea84f2ac91ed27c17d44",
+    "scene": "standard",
+    "en": "{15}Time's short. That's true.|{15}But getting worked up won't help.|{15}\"This is fine. {10}For now, this is fine.\""
+  },
+  {
+    "id": "page10",
+    "sha256": "d8ed66c5c2015896906fc7d318c2c27b05601e996be08fb9a863df2d4a58873f",
+    "scene": "advanced",
+    "en": "{15}Brutal drills. {10}A chance of expulsion.|{15}They know all that.|{15}But they can't run away."
+  },
+  {
+    "id": "page11",
+    "sha256": "068648e861d206b51bf0d4542e1140483465540c6e134a48f4bfbdde6dcdfe02",
+    "scene": "rules",
+    "en": "{15}Practice starts at last!|{15}Fail a drill and you have to try again."
+  },
+  {
+    "id": "page12",
+    "sha256": "7082bf4a7544368c3c35cc1ed1c1582814ee08648cb3f4eb5aa74d10e3e613f7",
+    "scene": "rules",
+    "en": "{15}And if you fail three times,|you're out of the academy. Tough rules."
+  },
+  {
+    "id": "page13",
+    "sha256": "5602564d3182294ac51b0a38189dc9e824d3ba13a3d3a077d8a6120e22c78e36",
+    "scene": "preview",
+    "en": "{30}Then Onigawara says the unthinkable!"
+  },
+  {
+    "id": "page14",
+    "sha256": "b059aa7ae43d365fe22efc99b3c98c602afc29969219a6e481ee36555c38b32c",
+    "scene": "preview",
+    "en": "{30}But next time, {10}an even bigger shock!"
+  },
+  {
+    "id": "page15",
+    "sha256": "b24808f70e69f901ea49cd3327b060483318cff28fe9ab2df8dc6898f2e6c8e4",
+    "scene": "preview",
+    "en": "{30}Next time, {10}the biggest incident|in academy history...!"
+  },
+  {
+    "id": "page16",
+    "sha256": "a85104925c6af2578923d8c25c4bde4145171e96a567c0c5b327ced3c2a6e090",
+    "scene": "preview",
+    "en": "{30}But next time, {10}a twist of fate|that seems to mock them all...!"
+  },
+  {
+    "id": "page17",
+    "sha256": "26cca725a148d489c20c2312811a718b6ef7e0c1d338662875d6da577a3fb949",
+    "scene": "fielding",
+    "en": "{15}\"Get out on the field, all of you.|{15}We're doing fielding drills.\""
+  },
+  {
+    "id": "page18",
+    "sha256": "05831e0c90eccb8700badaf9b1c97c98eec4bd0aad5426f5e27a3bfe539ecfbd",
+    "scene": "fielding",
+    "en": "{15}Onigawara's order comes out of nowhere.|The students can't hide their shock."
+  },
+  {
+    "id": "page19",
+    "sha256": "9ebff998197686bfaef635e062466577147b6b895fa14cbf3850cc7628c8575f",
+    "scene": "fielding",
+    "en": "{15}But they're also thinking the same thing.|{15}\"He got us at first, but we've changed.|{15}And we're going to prove it...!\""
+  },
+  {
+    "id": "page20",
+    "sha256": "b47d1b60a67e78eecd785665d30606cef4b56a59c9bf63db8c87ddd867a3ba80",
+    "scene": "pitching",
+    "en": "{15}\"Hey, let's see you pitch.\"|{15}Onigawara gives no warning at all.|{15}The students don't know how to react."
+  },
+  {
+    "id": "page21",
+    "sha256": "695a7aa6031e9d5d3cc695d52ce39a94477558cbab283bf37ac5d23bc1745334",
+    "scene": "pitching",
+    "en": "{15}At last, pitching practice begins.|{15}How's this going to turn out...?!"
+  },
+  {
+    "id": "page22",
+    "sha256": "25d7be51c7ca043fa3b7d9dcb086a58054281b698766c3dba1b728c15738f923",
+    "scene": "batting",
+    "en": "{15}\"Take batting practice on your own.\"|{15}Onigawara's tone is ice cold."
+  },
+  {
+    "id": "page23",
+    "sha256": "dbf0cd03df880dd289c4ca855e240eaf526a78efba124c2e9f75cd57d50eb685",
+    "scene": "batting",
+    "en": "{15}\"I'm wasting my breath on you lot.|{10}Do whatever you want.\"|{15}That's what he seems to be saying."
+  },
+  {
+    "id": "page24",
+    "sha256": "324cd5511054686fb4eb3e2ccbefd20162e3507d895017b8ae83ba2faad62a37",
+    "scene": "batting",
+    "en": "{15}Is this the end of the students'|dream of going pro...?!"
+  },
+  {
+    "id": "page25",
+    "sha256": "c50c3a364ab682799568af4f3abf93067684e3d57fb2d6ae44b2351bb95bed4b",
+    "scene": "running",
+    "en": "{15}\"Time to run the bases.\"|{15}Onigawara wants baserunning drills?!|{15}\"Why bring that up now?\""
+  },
+  {
+    "id": "page26",
+    "sha256": "4ee596d99ef7de79e28b7b5f94a5172cee02039774a762d599239bec67f8f709",
+    "scene": "running",
+    "en": "{15}\"Does he think we can't even|run the bases right?\"|{15}Tension hangs between coach and class..."
+  },
+  {
+    "id": "page27",
+    "sha256": "70b1358208853ae929ef8dafed965647fe49c112ddea209c5effb0288975456d",
+    "scene": "evaluation",
+    "en": "{15}What an incredible record!|{15}It's a miracle.|{15}But there's no doubt it's real."
+  },
+  {
+    "id": "page28",
+    "sha256": "e792f91309a164ed8fb135f18790a788e900a272ed1ce205a7edf1f4455933c9",
+    "scene": "evaluation",
+    "en": "{15}No sign of nerves. The player moves|with such grace and power.|{15}It's like watching a different person."
+  },
+  {
+    "id": "page29",
+    "sha256": "bb5f115f3ea66bc226091b4423f655608fcac729822d029675a603cc9ddf7fe2",
+    "scene": "evaluation",
+    "en": "{15}No fear. You showed what you can do.|{15}The gains may be small,|{15}but you're getting better for sure."
+  },
+  {
+    "id": "page30",
+    "sha256": "68226014e9e369c7802050b153e68f3793925d528a988e7295049f25ec1cd084",
+    "scene": "evaluation",
+    "en": "{15}It's hard to be happy with that.|{15}Still, that's where you stand.|{15}You have to face it and move on."
+  },
+  {
+    "id": "page31",
+    "sha256": "b43ab2a36953d8c1ee99e8f67768f3ffa175901da5a0efad46c81643e25e88ac",
+    "scene": "evaluation",
+    "en": "{15}\"No. I'm still not strong enough.|{15}I'm aiming for the pros.|{15}I can't settle for this...\""
+  },
+  {
+    "id": "page32",
+    "sha256": "104aeb25f6deb8d1832529b755c2266c3fb982ca0c94438034dab413edbd50be",
+    "scene": "evaluation",
+    "en": "{15}It's a bitter pill to swallow.|{15}But that's your level right now.|{15}You'll just have to accept it."
+  },
+  {
+    "id": "page33",
+    "sha256": "e898e391436ff5aaba58d2c2166a8b00f4bddb3beb0857f3db190112fc4fe1fb",
+    "scene": "expulsion",
+    "en": "{15}What a disgrace. {10}Hard work. Grit.|You laughed it all off as pointless.|{15}Look where that got you. Try again."
+  },
+  {
+    "id": "page34",
+    "sha256": "8c7bb80f98363df97764a55bdbb6868e3694ddd0ce975a532308c6505f2a5e1c",
+    "scene": "expulsion",
+    "en": "{15}It's game over.|But your life isn't over."
+  },
+  {
+    "id": "page35",
+    "sha256": "b2c7b2c429626083e98c770ebada33b2e0b3e6c5508be16f9f9aa21aaf05e32a",
+    "scene": "expulsion",
+    "en": "{15}Get back up as often as it takes.|{15}There's no shame in that..."
+  },
+  {
+    "id": "page36",
+    "sha256": "4a79f6936efcf0269b889947659a949ab25a80512e1aedf55f8fe18c4410f080",
+    "scene": "grades",
+    "en": "{15}It's time for grades.|{15}The students are about to find out|{15}what all their work has earned them."
+  },
+  {
+    "id": "page37",
+    "sha256": "e3ec1dd204f7ae6c5b9a1b19f5225d5b48a3aabb9ca14629560884472a2dea35",
+    "scene": "grades",
+    "en": "{15}Some look full of confidence.|{15}Others look anxious. {10}So many faces,|{15}but just one thought."
+  },
+  {
+    "id": "page38",
+    "sha256": "9bed64436fbfe7fe1a17dda24c4c36eeef93700694d6a9bdd6900846d0cc1c3e",
+    "scene": "grades",
+    "en": "{20}\"I want to go pro...\""
+  },
+  {
+    "id": "page39",
+    "sha256": "18597db2f4bd49bf48528d2d47892116abd3587456c0d3a493c7309c7b531f37",
+    "scene": "final preview",
+    "en": "{15}Next time, {10}a tearful finale!!"
+  },
+  {
+    "id": "page40",
+    "sha256": "0267af98fdc742e171d6114f5a48776489739e7d9929dd853b2f06f40da85af0",
+    "scene": "ending",
+    "en": "{15}Delinquents. {10}Losers. {10}Society's trash.|{15}Those labels stuck.|{15}That's how everyone saw them."
+  },
+  {
+    "id": "page41",
+    "sha256": "d81c6632ad293546ad3e4890f7fc7ecd94e254faba57869350574948c32e714a",
+    "scene": "ending",
+    "en": "{15}They came to believe it, too.|{15}\"I'm just a...\" They let themselves off easy.|{15}They never tried to change."
+  },
+  {
+    "id": "page42",
+    "sha256": "8c33beb866661927c06e05958f089ae00e3373e3dfceb821041818cf70ad2302",
+    "scene": "ending",
+    "en": "{15}But labels mean nothing in baseball.|{15}And there's no room for excuses.|{15}That's the world they're about to enter."
+  },
+  {
+    "id": "page43",
+    "sha256": "5de9028987f60af0e86315edfc51f942b5b2043d391a478dca7216f53e295941",
+    "scene": "ending",
+    "en": "{15}I'll get stronger. {10}I don't need help.|{15}Then people will treat me differently.|{15}That one goal brought them this far."
+  },
+  {
+    "id": "page44",
+    "sha256": "102e758f2e0f2dc5df0798609a2bd2a555960f07e831062776c570072c492a8e",
+    "scene": "ending",
+    "en": "{15}But now they see it.|{15}Since they took up baseball,|{15}they're the ones {10}who've changed."
+  },
+  {
+    "id": "page45",
+    "sha256": "d98d4fd417137cd53b27c30a7a84b659d0ca2dbef198eea223a7295fc578673f",
+    "scene": "running help",
+    "en": "Tap A and B repeatedly to run.|Keep it up too long and you'll tire out.|Pace yourself."
+  },
+  {
+    "id": "page46",
+    "sha256": "586784c6ee0a75e76fc6492afd3293dd06bc37a8570041dd49a0d42233917727",
+    "scene": "running help",
+    "en": "Watch out for obstacles on the course.|Press Up to jump over them|or Down to slide under them."
+  },
+  {
+    "id": "page47",
+    "sha256": "6d72756978b399d60b836ed3768664df2fb1fb06fc82585957958726ed95368a",
+    "scene": "running help",
+    "en": "Your rival runs at the bottom.|Don't let your rival beat you!"
+  }
+]

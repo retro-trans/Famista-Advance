@@ -1,0 +1,144 @@
+{
+  "language": "en",
+  "policy": "Use short English baseball terms. Drop honorifics. Use Coach with Onigawara in the introduction and his surname thereafter. Keep the students collective unless one speaks. Use the Latin name font with ABC, abc and 123 layouts for custom names.",
+  "terms": [
+    {
+      "jp": "ファミスタアドバンス",
+      "en": "Famista Advance",
+      "context": "Game title. Use the English title mark on both wallpapers."
+    },
+    {
+      "jp": "ファミスタ野球塾",
+      "en": "Famista Baseball Academy",
+      "context": "My Player story setting"
+    },
+    {
+      "jp": "鬼瓦",
+      "en": "Onigawara",
+      "context": "Coach, blunt and demanding. Drills the class before offering two tracks. No nickname given. See pages 03 to 08."
+    },
+    {
+      "jp": "塾生",
+      "en": "students",
+      "context": "Players in the class, initially cocky, then determined. No fixed name or gender for the custom player."
+    },
+    {
+      "jp": "凡人コース",
+      "en": "Standard",
+      "context": "The steady track, page09"
+    },
+    {
+      "jp": "特進コース",
+      "en": "Advanced",
+      "context": "High risk, high potential, page10"
+    },
+    {
+      "jp": "赤点",
+      "en": "fail",
+      "context": "A failed drill counts toward expulsion."
+    },
+    {
+      "jp": "退学",
+      "en": "expulsion",
+      "context": "Three failed drills"
+    },
+    {
+      "jp": "投球",
+      "en": "Pitching",
+      "context": "Academy drill"
+    },
+    {
+      "jp": "守備",
+      "en": "Fielding",
+      "context": "Academy drill"
+    },
+    {
+      "jp": "打撃",
+      "en": "Batting",
+      "context": "Academy drill"
+    },
+    {
+      "jp": "走塁",
+      "en": "Running",
+      "context": "Baserunning drill"
+    },
+    {
+      "jp": "ミート",
+      "en": "Contact",
+      "context": "CON on the small batting indicator"
+    },
+    {
+      "jp": "パワー",
+      "en": "Power",
+      "context": "Batting strength"
+    },
+    {
+      "jp": "球速",
+      "en": "Velocity",
+      "context": "V in pitching drill"
+    },
+    {
+      "jp": "落下点",
+      "en": "Marker",
+      "context": "Where the ball will land"
+    },
+    {
+      "jp": "代打",
+      "en": "Pinch Hit",
+      "context": "PH"
+    },
+    {
+      "jp": "代走",
+      "en": "Pinch Run",
+      "context": "PR"
+    },
+    {
+      "jp": "リリーフ",
+      "en": "Relief",
+      "context": "Pitching change"
+    },
+    {
+      "jp": "四死",
+      "en": "BB+",
+      "context": "Walks and hit batters"
+    },
+    {
+      "jp": "勝点",
+      "en": "GW",
+      "context": "Game-winning RBI"
+    },
+    {
+      "jp": "併殺",
+      "en": "DP",
+      "context": "Double play"
+    },
+    {
+      "jp": "ナムコスターズ",
+      "en": "Namco Stars",
+      "context": "Team 15"
+    },
+    {
+      "jp": "日本シリーズ",
+      "en": "Japan Series",
+      "context": "Season championship, Jpn Series in menu"
+    },
+    {
+      "jp": "ペナント",
+      "en": "Season",
+      "context": "League play"
+    },
+    {
+      "jp": "オープン戦",
+      "en": "Exhibition",
+      "context": "Single game"
+    }
+  ],
+  "rosters": "rosters.json uses 400 ordered slots, 25 per team, in the order of ui.en.json team. Initials distinguish repeated surnames. Readings are provisional.",
+  "references": [
+    "https://www.bandainamcoent.co.jp/cs/list/famista-adv/mode/index.html",
+    "https://baseballking.jp/ns/430713/",
+    "https://npb.jp/nippons/2002/roster.html",
+    "https://npb.jp/bis/players/33135111.html",
+    "https://www.mlb.com/player/brady-raggio-120886"
+  ]
+}
