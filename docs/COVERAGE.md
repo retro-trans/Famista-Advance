@@ -1,4 +1,6 @@
-# 0.1.2 screenshot review
+# 0.8.0 screenshot review
+
+The first public patch recreates the same English ROM as the 0.1.2 screenshot build.
 
 The local test gallery and its saves stay outside version control. All 443 prior entries have a current counterpart. The new gallery contains 310 captures after consolidating repeated checks and adding follow-ups.
 

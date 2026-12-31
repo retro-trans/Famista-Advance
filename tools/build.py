@@ -7,11 +7,11 @@ from graphics import pics
 from tiles import decode,encode
 from compression import unpack,pack
 
-VERSION='0.1.2'
+VERSION='0.8.0'
 NAME='Famista Advance (English) v'+VERSION
 OUT=Path('work/output')
 ROM=OUT/(NAME+'.gba')
-PATCH=OUT/(NAME+'.xdelta')
+PATCH=OUT/('Famista-Advance-English-v'+VERSION+'.xdelta')
 LAYOUT=Path('work/ui/layout.json')
 def spans(r):
     if 'pieces' in r:yield from r['pieces']

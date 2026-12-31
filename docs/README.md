@@ -1,14 +1,14 @@
-# Famista Advance • English 0.1.2
+# Famista Advance • English 0.8.0
 
-This is a partial English translation. See the [test summary](COVERAGE.md). The playable image and xdelta patch are in `work/output`. Use the image directly for local play or apply the patch to your own unmodified Japanese ROM. Keep an independent copy of your save when testing. Name entry starts on ABC. Press R for lowercase and R again for digits. These tabs replace kana input. Existing save files are not converted.
+This is a partial English translation. See the [test summary](COVERAGE.md). The local build writes the playable image and xdelta patch to `work/output`. Use the image directly for local play or apply the patch to your own unmodified Japanese ROM. Keep an independent copy of your save when testing. Name entry starts on ABC. Press R for lowercase and R again for digits. These tabs replace kana input. Existing save files are not converted.
 
 ## Identity
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Famista Advance (Japan).gba | 4194304 | `7a6aa90866b6b5e4f6577e93edd4a7140f256e7633e0bf86b5d73e4ba3ab8229` |
-| Famista Advance (English) v0.1.2.gba | 8388608 | `80d2666066115984413baec8e224bf747badd27fbd7f8585b65fc97f1d948e0e` |
-| Famista Advance (English) v0.1.2.xdelta | 195212 | `6db8cd8d0ee9dcbdc5cd55b4862db0b4c6e5254abc78ab8ad96c8cb8c90ad0a4` |
+| Famista Advance (English) v0.8.0.gba | 8388608 | `80d2666066115984413baec8e224bf747badd27fbd7f8585b65fc97f1d948e0e` |
+| Famista-Advance-English-v0.8.0.xdelta | 195212 | `6db8cd8d0ee9dcbdc5cd55b4862db0b4c6e5254abc78ab8ad96c8cb8c90ad0a4` |
 
 The supplied GBA image has title FAMISTA, code AN7J, maker AF, revision 0, CRC32 F7A58AE8 and header check byte B5. The SHA-256 above is the local input fingerprint. No other edition is supported.
 
@@ -30,7 +30,7 @@ py -3.11 tools/audit.py --write
 The builder creates a temporary patch, applies it to the clean source, checks the exact reconstructed image and verifies all record fingerprints before copying the outputs. The xdelta application header is disabled to avoid recording local paths. To apply manually, use an unused destination.
 
 ```powershell
-work\emulator\xdelta3.exe -d -s 'Famista Advance (Japan).gba' 'work\output\Famista Advance (English) v0.1.2.xdelta' 'work\source\applied.gba'
+work\emulator\xdelta3.exe -d -s 'Famista Advance (Japan).gba' 'work\output\Famista-Advance-English-v0.8.0.xdelta' 'work\source\applied.gba'
 ```
 
 ## Editing

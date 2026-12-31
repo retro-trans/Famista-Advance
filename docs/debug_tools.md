@@ -1,4 +1,4 @@
-# Debug tools for AN7J • 0.1.2
+# Debug tools for AN7J • 0.8.0
 
 ## Portable emulator
 
@@ -16,7 +16,7 @@ py -3.11 tools/routes.py all --run
 py -3.11 tools/screens.py
 py -3.11 tools/screens.py --write
 py -3.11 tools/debug.py trace down
-py -3.11 tools/debug.py state 'work/emulator/states/v0.1.2-academy-confirm-80d26660.state'
+py -3.11 tools/debug.py state 'work/emulator/states/v0.8.0-academy-confirm-80d26660.state'
 ```
 
 The named routes also work individually, for example `py -3.11 tools/routes.py season --run`. Each starts from power-on, writes fresh screenshots and state files under `work/ui` and records steps in JSON. Use the generated overview and screens.json for labelled examples with approximate screen rectangles in x, y, width, height order. The match command sets one inning and automatic defense and running, then presses A until the sample ends. Ties can force extra innings. The save test writes preferences through the game, unloads the core, loads only the 512 EEPROM bytes into a new core, and checks the option fields and save bytes. The scrolling wallpaper is excluded from the pixel comparison.
@@ -24,10 +24,10 @@ The named routes also work individually, for example `py -3.11 tools/routes.py s
 ## Manual playback and scene preview
 
 ```powershell
-$rom = 'work/output/Famista Advance (English) v0.1.2.gba'
+$rom = 'work/output/Famista Advance (English) v0.8.0.gba'
 py -3.11 tools/play.py jp 120 120 120 start a a a a start:75 a:65 --save
 py -3.11 tools/play.py $rom 120 120 120 start a a a a start:75 a:65 --save
-py -3.11 tools/play.py $rom '@work/emulator/states/v0.1.2-academy-confirm-80d26660.state' a:500 --save
+py -3.11 tools/play.py $rom '@work/emulator/states/v0.8.0-academy-confirm-80d26660.state' a:500 --save
 ```
 
 Numbers are frames. A key presses for four frames and releases for 40 by default. Use `key:frames` to change release time, `left+a` for a chord and `@file` to restore a state. Run the preview command first to generate the state. The state above precedes the Yes selection that starts the story. Use the hash suffix to distinguish earlier development snapshots. Do not load a state captured during a relocated string in a different build.

@@ -1,5 +1,11 @@
 # Change log
 
+## 0.8.0 — First public English patch
+
+- Packaged the playtested 0.1.2 build for the Japanese Game Boy Advance cartridge (AN7J revision 0). The ROM and patch bytes are unchanged.
+- Added Retro Trans Automatic instructions and a full xdelta patch named `Famista-Advance-English-v0.8.0.xdelta`. Apply it to a clean Japanese dump.
+- This partial translation covers menus, rosters, gameplay graphics, the My Player story and staff credits. Five staff entries use surnames only. See [coverage](COVERAGE.md) for test gaps.
+
 ## Repository setup
 
 - Added the project README and portable build instructions. The optional screenshot archiver now resolves its location from the environment. No change to the 0.1.2 ROM or patch.
